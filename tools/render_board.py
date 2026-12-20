@@ -250,13 +250,14 @@ def page_two(m):
 </header>
 <div class="panel matrix"><table class="mx"><tr>{head}</tr>{''.join(body_rows)}</table></div>
 <div class="low" style="height:186px">
-  <div class="panel card"><h2>TECHNIQUE BRIEF &mdash; SELECT A CELL IN THE MATRIX</h2>
-    <div style="font-size:9.5px;letter-spacing:1.1px;color:var(--dim);margin-bottom:7px">WHAT IT IS</div>
+  <div class="panel card"><h2>HOW TO READ THIS &mdash; PRIORITISING DETECTION WORK</h2>
+    <div style="font-size:9.5px;letter-spacing:1.1px;color:var(--dim);margin-bottom:7px">WHY THE HEAT MATTERS</div>
     <p style="font-size:11.5px;color:#A8AEBC;line-height:1.55">Each cell counts the distinct
-    actor groups observed using that technique. Counts come from tag to cell mapping, so one
-    technique recorded under several tag spellings is still counted once. The warning in the
-    panel title is a data quality canary: it reports tag spellings present in the data that
-    reach no cell at all, which would otherwise be a silent gap.</p></div>
+    adversary groups observed using that technique in this scope and window. The hottest cells
+    are where the most groups operate, so they are where detection work pays off first. A cold
+    cell means nothing was observed here, not that it is covered. The warning beside this panel
+    counts tag spellings that reach no cell: those techniques drop out of the ranking silently,
+    which makes a gap in coverage look like coverage.</p></div>
   <div class="panel card"><h2>TOP ACTOR GROUPS &mdash; DISTINCT TECHNIQUES USED{warn}</h2>{bars}</div>
 </div>
 <footer>{FOOT}Page 2 of 2.</footer>

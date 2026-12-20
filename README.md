@@ -32,6 +32,48 @@ The repository contains the calculation layer, the model design, a synthetic
 dataset, and tooling that computes and renders the result so you can see it
 without a BI tool.
 
+## Why the coverage view matters
+
+This is the part that makes the dashboard worth building, so it is worth
+stating plainly.
+
+The technique framework lists hundreds of behaviours. No team can write and
+maintain a detection for every one of them, and no team should try. Without
+some way to rank them, coverage work gets driven by whatever report somebody
+read most recently.
+
+Colouring each cell by **how many distinct adversary groups have been observed
+using that technique**, inside the sector and the time window that apply to
+you, changes the question. It stops being "what could an attacker do" and
+becomes "what are attackers actually doing to organisations like this one".
+That ranking is a detection backlog. Start at the hottest cells.
+
+**Why distinct groups and not report volume.** Ten reports about one group
+describe one group's tradecraft. One report each about ten groups says the
+technique is in general use and you are likely to meet it whoever turns up.
+Breadth of adoption predicts exposure better than how much has been written.
+
+**A cold cell is not a covered cell.** It means nothing was observed in this
+window and this scope. Unknown and safe are different things, and the two get
+confused constantly when a matrix is read as a scorecard.
+
+**The gap is the deliverable.** Put the techniques you can already detect next
+to the techniques adversaries are actually using, and the difference is the
+work. The heat map is the input to that comparison, not the end of it.
+
+**It also supports a second question.** If one particular group matters to
+you, the breadth chart shows how wide its technique spread is. That is the
+difference between writing one rule and building a set of detections shaped
+like the way that group operates.
+
+**And this is why the data quality canary is on the page.** If a technique tag
+stops mapping to a cell, that technique quietly drops out of the ranking. The
+cell goes cold while the behaviour carries on. A gap analysis built on it
+would be wrong in the worst possible direction: it would show as covered
+something nobody is watching. That is too important to leave in a log file, so
+the count sits in the panel title where the people using the matrix will see
+it.
+
 ## Status
 
 Working. The model and the two pages were built, deployed and used. This

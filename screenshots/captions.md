@@ -13,7 +13,11 @@ came back scored and how many are still waiting, which is the signal that the
 enrichment source is degraded. Sample data only.
 
 **02-technique-coverage.png**
-The technique coverage page. Each cell counts the distinct actor groups
-observed using that technique, coloured on a five step heat ramp. The warning
-in the right hand panel title is the data quality canary reporting tag
-spellings that reach no cell. Sample data only.
+The technique coverage page, and the reason the project exists. Each cell
+counts the distinct adversary groups observed using that technique, coloured
+on a five step heat ramp, so the matrix reads as a ranked backlog for
+detection work rather than a checklist. The hottest cells are where the most
+groups operate. A cold cell means nothing was observed, not that it is
+covered. The warning in the right hand panel title is the data quality canary:
+a technique whose tag stops mapping drops out of the ranking silently, which
+would make a gap in coverage look like coverage. Sample data only.

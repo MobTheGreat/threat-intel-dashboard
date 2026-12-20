@@ -75,6 +75,14 @@ spelling that nobody has mapped yet produces a quiet gap rather than an error.
 A measure counts tags present in the data that reach no cell, and the matrix
 page shows that count in a panel title. A gap announces itself.
 
+This matters more than a normal data quality check, because of what the matrix
+is used for. The heat on each cell ranks techniques by how many adversary
+groups use them, and that ranking is what detection work is planned against. A
+technique that stops mapping does not raise an error. Its cell just goes cold
+while the behaviour carries on, and the next person to read the matrix
+concludes nobody is using it. The failure mode is a blind spot that looks like
+good news, which is why the count is on the page and not in a log.
+
 ## A bug worth recording
 
 The canary measure originally inherited the filter context of the visual it
