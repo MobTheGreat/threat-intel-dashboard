@@ -1,0 +1,9 @@
+{
+  "_comment": "Copy to config.json to point the deployment tooling at a workspace. Blank values are placeholders. Never commit a filled-in config.json, and never put secrets in it; read them from the environment instead.",
+  "tenant_id": "",
+  "workspace_id": "",
+  "dataset_id": "",
+  "report_id": "",
+  "api_base": "https://api.example.com/v1",
+  "_secrets": "Read API credentials from environment variables, for example FEED_API_TOKEN and FEED_API_SECRET. Do not store them here."
+}

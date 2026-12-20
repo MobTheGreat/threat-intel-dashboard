@@ -1,0 +1,7 @@
+Sector,InScope
+Sub-sector A,TRUE
+Sub-sector B,TRUE
+Sub-sector C,TRUE
+Sub-sector D,TRUE
+Out-of-scope sector E,FALSE
+Out-of-scope sector F,FALSE

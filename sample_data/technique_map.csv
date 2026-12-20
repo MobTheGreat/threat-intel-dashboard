@@ -1,0 +1,84 @@
+SourceTag,CellKey
+Technique A1,Initial Access|Technique A1
+Technique A2,Initial Access|Technique A2
+Technique A3,Initial Access|Technique A3
+Technique A3 (alt),Initial Access|Technique A3
+Technique A4,Initial Access|Technique A4
+Technique A5,Initial Access|Technique A5
+Technique B1,Execution|Technique B1
+Technique B2,Execution|Technique B2
+Technique B3,Execution|Technique B3
+Technique B4,Execution|Technique B4
+Technique B5,Execution|Technique B5
+Technique B6,Execution|Technique B6
+Technique B7,Execution|Technique B7
+Technique B8,Execution|Technique B8
+Technique C1,Persistence|Technique C1
+Technique C2,Persistence|Technique C2
+Technique C3,Persistence|Technique C3
+Technique C4,Persistence|Technique C4
+Technique C4 (alt),Persistence|Technique C4
+Technique C5,Persistence|Technique C5
+Technique D1,Privilege Escalation|Technique D1
+Technique D2,Privilege Escalation|Technique D2
+Technique D3,Privilege Escalation|Technique D3
+Technique D4,Privilege Escalation|Technique D4
+Technique D5,Privilege Escalation|Technique D5
+Technique D6,Privilege Escalation|Technique D6
+Technique E1,Evasion|Technique E1
+Technique E2,Evasion|Technique E2
+Technique E3,Evasion|Technique E3
+Technique E4,Evasion|Technique E4
+Technique E5,Evasion|Technique E5
+Technique F1,Discovery|Technique F1
+Technique F2,Discovery|Technique F2
+Technique F2 (alt),Discovery|Technique F2
+Technique F3,Discovery|Technique F3
+Technique F4,Discovery|Technique F4
+Technique F5,Discovery|Technique F5
+Technique G1,Lateral Movement|Technique G1
+Technique G2,Lateral Movement|Technique G2
+Technique G2 (alt),Lateral Movement|Technique G2
+Technique G3,Lateral Movement|Technique G3
+Technique G4,Lateral Movement|Technique G4
+Technique G5,Lateral Movement|Technique G5
+Technique G5 (alt),Lateral Movement|Technique G5
+Technique G6,Lateral Movement|Technique G6
+Technique H1,Collection|Technique H1
+Technique H2,Collection|Technique H2
+Technique H3,Collection|Technique H3
+Technique H3 (alt),Collection|Technique H3
+Technique H4,Collection|Technique H4
+Technique H5,Collection|Technique H5
+Technique I1,Command and Control|Technique I1
+Technique I1 (alt),Command and Control|Technique I1
+Technique I2,Command and Control|Technique I2
+Technique I3,Command and Control|Technique I3
+Technique I4,Command and Control|Technique I4
+Technique I5,Command and Control|Technique I5
+Technique I6,Command and Control|Technique I6
+Technique J1,Inhibit Response|Technique J1
+Technique J2,Inhibit Response|Technique J2
+Technique J2 (alt),Inhibit Response|Technique J2
+Technique J3,Inhibit Response|Technique J3
+Technique J3 (alt),Inhibit Response|Technique J3
+Technique J4,Inhibit Response|Technique J4
+Technique J4 (alt),Inhibit Response|Technique J4
+Technique J5,Inhibit Response|Technique J5
+Technique J6,Inhibit Response|Technique J6
+Technique J6 (alt),Inhibit Response|Technique J6
+Technique K1,Impair Process Control|Technique K1
+Technique K2,Impair Process Control|Technique K2
+Technique K3,Impair Process Control|Technique K3
+Technique K3 (alt),Impair Process Control|Technique K3
+Technique K4,Impair Process Control|Technique K4
+Technique K5,Impair Process Control|Technique K5
+Technique K6,Impair Process Control|Technique K6
+Technique K7,Impair Process Control|Technique K7
+Technique K8,Impair Process Control|Technique K8
+Technique L1,Impact|Technique L1
+Technique L2,Impact|Technique L2
+Technique L3,Impact|Technique L3
+Technique L4,Impact|Technique L4
+Technique L5,Impact|Technique L5
+Technique L6,Impact|Technique L6

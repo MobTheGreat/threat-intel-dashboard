@@ -1,0 +1,246 @@
+ReportId,SourceTag,Framework
+SAMPLE-0001,Technique I3,ICS Technique
+SAMPLE-0001,Technique I2,ICS Technique
+SAMPLE-0002,Technique Z9,ICS Technique
+SAMPLE-0003,Technique E2,ICS Technique
+SAMPLE-0004,Technique E2,ICS Technique
+SAMPLE-0004,Technique G5 (alt),ICS Technique
+SAMPLE-0005,Technique H3,ICS Technique
+SAMPLE-0005,Technique G5 (alt),ICS Technique
+SAMPLE-0006,Technique F3,ICS Technique
+SAMPLE-0006,Technique H3 (alt),ICS Technique
+SAMPLE-0006,Technique C5,ICS Technique
+SAMPLE-0006,Technique G3,ICS Technique
+SAMPLE-0007,Technique G5,ICS Technique
+SAMPLE-0007,Technique F2 (alt),ICS Technique
+SAMPLE-0007,Technique D6,ICS Technique
+SAMPLE-0008,Technique H1,ICS Technique
+SAMPLE-0008,Technique L5,ICS Technique
+SAMPLE-0008,Technique K3,ICS Technique
+SAMPLE-0009,Technique J4,ICS Technique
+SAMPLE-0009,Technique K3 (alt),ICS Technique
+SAMPLE-0011,Technique G1,ICS Technique
+SAMPLE-0013,Technique E2,ICS Technique
+SAMPLE-0013,Technique K7,ICS Technique
+SAMPLE-0013,Technique J1,ICS Technique
+SAMPLE-0013,Technique Z9,ICS Technique
+SAMPLE-0016,Technique I1,ICS Technique
+SAMPLE-0016,Technique I1 (alt),ICS Technique
+SAMPLE-0016,Technique L5,ICS Technique
+SAMPLE-0016,Technique D2,ICS Technique
+SAMPLE-0017,Technique B5,ICS Technique
+SAMPLE-0017,Technique I2,ICS Technique
+SAMPLE-0017,Technique H3,ICS Technique
+SAMPLE-0017,Technique I5,ICS Technique
+SAMPLE-0018,Technique K6,ICS Technique
+SAMPLE-0018,Technique D3,ICS Technique
+SAMPLE-0019,Technique J6 (alt),ICS Technique
+SAMPLE-0019,Technique E4,ICS Technique
+SAMPLE-0019,Technique I4,ICS Technique
+SAMPLE-0019,Technique G2 (alt),ICS Technique
+SAMPLE-0020,Technique G1,ICS Technique
+SAMPLE-0020,Technique K1,ICS Technique
+SAMPLE-0020,Technique C1,ICS Technique
+SAMPLE-0021,Technique D6,ICS Technique
+SAMPLE-0021,Technique K6,ICS Technique
+SAMPLE-0021,Technique G1,ICS Technique
+SAMPLE-0021,Technique H3,ICS Technique
+SAMPLE-0022,Technique E4,ICS Technique
+SAMPLE-0023,Technique Z9 (alt),ICS Technique
+SAMPLE-0024,Technique H2,ICS Technique
+SAMPLE-0024,Technique C1,ICS Technique
+SAMPLE-0024,Technique A2,ICS Technique
+SAMPLE-0025,Technique K1,ICS Technique
+SAMPLE-0025,Technique H2,ICS Technique
+SAMPLE-0025,Technique A3 (alt),ICS Technique
+SAMPLE-0025,Technique G5 (alt),ICS Technique
+SAMPLE-0026,Technique J3 (alt),ICS Technique
+SAMPLE-0027,Technique G3,ICS Technique
+SAMPLE-0027,Technique L6,ICS Technique
+SAMPLE-0028,Technique K5,ICS Technique
+SAMPLE-0029,Technique A3 (alt),ICS Technique
+SAMPLE-0030,Technique H3 (alt),ICS Technique
+SAMPLE-0031,Technique Z9,ICS Technique
+SAMPLE-0032,Technique G1,ICS Technique
+SAMPLE-0032,Technique A2,ICS Technique
+SAMPLE-0032,Technique D2,ICS Technique
+SAMPLE-0032,Technique I2,ICS Technique
+SAMPLE-0033,Technique E1,ICS Technique
+SAMPLE-0037,Technique A1,ICS Technique
+SAMPLE-0037,Technique J5,ICS Technique
+SAMPLE-0037,Technique J1,ICS Technique
+SAMPLE-0038,Technique C1,ICS Technique
+SAMPLE-0038,Technique B1,ICS Technique
+SAMPLE-0038,Technique C2,ICS Technique
+SAMPLE-0038,Technique L3,ICS Technique
+SAMPLE-0039,Technique L6,ICS Technique
+SAMPLE-0039,Technique B2,ICS Technique
+SAMPLE-0040,Technique K8,ICS Technique
+SAMPLE-0040,Technique K3 (alt),ICS Technique
+SAMPLE-0040,Technique G6,ICS Technique
+SAMPLE-0040,Technique C1,ICS Technique
+SAMPLE-0041,Technique G6,ICS Technique
+SAMPLE-0041,Technique J1,ICS Technique
+SAMPLE-0042,Technique C1,ICS Technique
+SAMPLE-0042,Technique B4,ICS Technique
+SAMPLE-0042,Technique G5 (alt),ICS Technique
+SAMPLE-0043,Technique H1,ICS Technique
+SAMPLE-0043,Technique I4,ICS Technique
+SAMPLE-0043,Technique F2,ICS Technique
+SAMPLE-0043,Technique E3,ICS Technique
+SAMPLE-0044,Technique J6,ICS Technique
+SAMPLE-0045,Technique K3,ICS Technique
+SAMPLE-0046,Technique D3,ICS Technique
+SAMPLE-0046,Technique E2,ICS Technique
+SAMPLE-0046,Technique I4,ICS Technique
+SAMPLE-0047,Technique I4,ICS Technique
+SAMPLE-0047,Technique A3,ICS Technique
+SAMPLE-0047,Technique E2,ICS Technique
+SAMPLE-0047,Technique A1,ICS Technique
+SAMPLE-0047,Technique Z9,ICS Technique
+SAMPLE-0048,Technique G5,ICS Technique
+SAMPLE-0048,Technique J4 (alt),ICS Technique
+SAMPLE-0048,Technique A4,ICS Technique
+SAMPLE-0050,Technique B3,ICS Technique
+SAMPLE-0050,Technique J3 (alt),ICS Technique
+SAMPLE-0050,Technique I4,ICS Technique
+SAMPLE-0050,Technique B6,ICS Technique
+SAMPLE-0051,Technique D1,ICS Technique
+SAMPLE-0051,Technique C2,ICS Technique
+SAMPLE-0053,Technique I1 (alt),ICS Technique
+SAMPLE-0053,Technique F2,ICS Technique
+SAMPLE-0053,Technique J1,ICS Technique
+SAMPLE-0053,Technique D1,ICS Technique
+SAMPLE-0054,Technique C4 (alt),ICS Technique
+SAMPLE-0055,Technique J2,ICS Technique
+SAMPLE-0055,Technique L6,ICS Technique
+SAMPLE-0056,Technique I1 (alt),ICS Technique
+SAMPLE-0056,Technique C4,ICS Technique
+SAMPLE-0056,Technique J6,ICS Technique
+SAMPLE-0057,Technique D3,ICS Technique
+SAMPLE-0058,Technique L3,ICS Technique
+SAMPLE-0059,Technique J1,ICS Technique
+SAMPLE-0059,Technique K3 (alt),ICS Technique
+SAMPLE-0059,Technique J3,ICS Technique
+SAMPLE-0059,Technique K4,ICS Technique
+SAMPLE-0061,Technique K3,ICS Technique
+SAMPLE-0062,Technique E4,ICS Technique
+SAMPLE-0063,Technique D4,ICS Technique
+SAMPLE-0063,Technique G5,ICS Technique
+SAMPLE-0064,Technique D5,ICS Technique
+SAMPLE-0064,Technique E1,ICS Technique
+SAMPLE-0064,Technique A5,ICS Technique
+SAMPLE-0065,Technique A1,ICS Technique
+SAMPLE-0065,Technique J4 (alt),ICS Technique
+SAMPLE-0065,Technique B1,ICS Technique
+SAMPLE-0066,Technique Z9,ICS Technique
+SAMPLE-0067,Technique I1 (alt),ICS Technique
+SAMPLE-0068,Technique I2,ICS Technique
+SAMPLE-0070,Technique K4,ICS Technique
+SAMPLE-0070,Technique J2,ICS Technique
+SAMPLE-0071,Technique A3 (alt),ICS Technique
+SAMPLE-0071,Technique J5,ICS Technique
+SAMPLE-0071,Technique G2,ICS Technique
+SAMPLE-0072,Technique H3 (alt),ICS Technique
+SAMPLE-0074,Technique F5,ICS Technique
+SAMPLE-0074,Technique G5,ICS Technique
+SAMPLE-0074,Technique D6,ICS Technique
+SAMPLE-0074,Technique B6,ICS Technique
+SAMPLE-0076,Technique F5,ICS Technique
+SAMPLE-0076,Technique K7,ICS Technique
+SAMPLE-0076,Technique C3,ICS Technique
+SAMPLE-0078,Technique G5 (alt),ICS Technique
+SAMPLE-0078,Technique L4,ICS Technique
+SAMPLE-0079,Technique C4 (alt),ICS Technique
+SAMPLE-0079,Technique B5,ICS Technique
+SAMPLE-0079,Technique B3,ICS Technique
+SAMPLE-0081,Technique I2,ICS Technique
+SAMPLE-0082,Technique C5,ICS Technique
+SAMPLE-0082,Technique C4,ICS Technique
+SAMPLE-0083,Technique K2,ICS Technique
+SAMPLE-0083,Technique L5,ICS Technique
+SAMPLE-0083,Technique B6,ICS Technique
+SAMPLE-0084,Technique D3,ICS Technique
+SAMPLE-0084,Technique K3,ICS Technique
+SAMPLE-0084,Technique L1,ICS Technique
+SAMPLE-0084,Technique L5,ICS Technique
+SAMPLE-0085,Technique J3,ICS Technique
+SAMPLE-0085,Technique B4,ICS Technique
+SAMPLE-0085,Technique G1,ICS Technique
+SAMPLE-0086,Technique G5,ICS Technique
+SAMPLE-0086,Technique J3,ICS Technique
+SAMPLE-0086,Technique H5,ICS Technique
+SAMPLE-0086,Technique F4,ICS Technique
+SAMPLE-0088,Technique L1,ICS Technique
+SAMPLE-0089,Technique D2,ICS Technique
+SAMPLE-0089,Technique K5,ICS Technique
+SAMPLE-0089,Technique F2 (alt),ICS Technique
+SAMPLE-0089,Technique L6,ICS Technique
+SAMPLE-0090,Technique L1,ICS Technique
+SAMPLE-0091,Technique H3,ICS Technique
+SAMPLE-0091,Technique G1,ICS Technique
+SAMPLE-0092,Technique B7,ICS Technique
+SAMPLE-0092,Technique H3,ICS Technique
+SAMPLE-0092,Technique E2,ICS Technique
+SAMPLE-0092,Technique I5,ICS Technique
+SAMPLE-0093,Technique B3,ICS Technique
+SAMPLE-0093,Technique D5,ICS Technique
+SAMPLE-0093,Technique K3,ICS Technique
+SAMPLE-0093,Technique K5,ICS Technique
+SAMPLE-0094,Technique B1,ICS Technique
+SAMPLE-0096,Technique G6,ICS Technique
+SAMPLE-0097,Technique J6 (alt),ICS Technique
+SAMPLE-0097,Technique D3,ICS Technique
+SAMPLE-0098,Technique F2,ICS Technique
+SAMPLE-0098,Technique G5,ICS Technique
+SAMPLE-0098,Technique C2,ICS Technique
+SAMPLE-0098,Technique E4,ICS Technique
+SAMPLE-0099,Technique C3,ICS Technique
+SAMPLE-0099,Technique J3 (alt),ICS Technique
+SAMPLE-0099,Technique F3,ICS Technique
+SAMPLE-0099,Technique B1,ICS Technique
+SAMPLE-0100,Technique L6,ICS Technique
+SAMPLE-0100,Technique E4,ICS Technique
+SAMPLE-0100,Technique B4,ICS Technique
+SAMPLE-0100,Technique K4,ICS Technique
+SAMPLE-0101,Technique G2 (alt),ICS Technique
+SAMPLE-0101,Technique B1,ICS Technique
+SAMPLE-0101,Technique L5,ICS Technique
+SAMPLE-0102,Technique L4,ICS Technique
+SAMPLE-0103,Technique K6,ICS Technique
+SAMPLE-0103,Technique E1,ICS Technique
+SAMPLE-0103,Technique D1,ICS Technique
+SAMPLE-0104,Technique H3 (alt),ICS Technique
+SAMPLE-0104,Technique F2,ICS Technique
+SAMPLE-0104,Technique D2,ICS Technique
+SAMPLE-0105,Technique E4,ICS Technique
+SAMPLE-0105,Technique J2 (alt),ICS Technique
+SAMPLE-0105,Technique A2,ICS Technique
+SAMPLE-0105,Technique A3,ICS Technique
+SAMPLE-0108,Technique F4,ICS Technique
+SAMPLE-0109,Technique K6,ICS Technique
+SAMPLE-0109,Technique D5,ICS Technique
+SAMPLE-0110,Technique I1 (alt),ICS Technique
+SAMPLE-0110,Technique F2,ICS Technique
+SAMPLE-0110,Technique L2,ICS Technique
+SAMPLE-0110,Technique L3,ICS Technique
+SAMPLE-0111,Technique C5,ICS Technique
+SAMPLE-0111,Technique H1,ICS Technique
+SAMPLE-0112,Technique K5,ICS Technique
+SAMPLE-0113,Technique C5,ICS Technique
+SAMPLE-0113,Technique G2 (alt),ICS Technique
+SAMPLE-0113,Technique A3,ICS Technique
+SAMPLE-0113,Technique F1,ICS Technique
+SAMPLE-0114,Technique K4,ICS Technique
+SAMPLE-0114,Technique I6,ICS Technique
+SAMPLE-0115,Technique A5,ICS Technique
+SAMPLE-0115,Technique B2,ICS Technique
+SAMPLE-0115,Technique F4,ICS Technique
+SAMPLE-0115,Technique J1,ICS Technique
+SAMPLE-0116,Technique A1,ICS Technique
+SAMPLE-0116,Technique B1,ICS Technique
+SAMPLE-0117,Technique D4,ICS Technique
+SAMPLE-0117,Technique H5,ICS Technique
+SAMPLE-0117,Technique A4,ICS Technique
+SAMPLE-0121,Technique I1,ICS Technique
+SAMPLE-0121,Technique A5,ICS Technique

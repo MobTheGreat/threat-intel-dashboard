@@ -1,0 +1,124 @@
+ReportId,Title,ReleaseDate,ThreatLevel,IOCCount,HasIOCFeed,ReportType
+SAMPLE-0001,Sample advisory 0001,2025-04-13,3,0,FALSE,Advisory
+SAMPLE-0002,Sample advisory 0002,2026-01-17,2,0,FALSE,Weekly Summary
+SAMPLE-0003,Sample advisory 0003,2025-08-08,3,38,TRUE,Weekly Summary
+SAMPLE-0004,Sample advisory 0004,2025-12-15,2,0,FALSE,Weekly Summary
+SAMPLE-0005,Sample advisory 0005,2025-10-25,2,0,FALSE,Weekly Summary
+SAMPLE-0006,Sample advisory 0006,2025-12-04,3,0,FALSE,Advisory
+SAMPLE-0007,Sample advisory 0007,2025-06-27,1,0,FALSE,Technical Report
+SAMPLE-0008,Sample advisory 0008,2025-04-29,2,3,TRUE,Advisory
+SAMPLE-0009,Sample advisory 0009,2026-02-20,3,0,FALSE,Technical Report
+SAMPLE-0010,Sample advisory 0010,2025-08-28,1,22,TRUE,Advisory
+SAMPLE-0011,Sample advisory 0011,2025-11-22,2,0,FALSE,Advisory
+SAMPLE-0012,Sample advisory 0012,2025-05-11,2,0,FALSE,Technical Report
+SAMPLE-0013,Sample advisory 0013,2025-10-16,2,0,FALSE,Advisory
+SAMPLE-0014,Sample advisory 0014,2025-09-01,2,7,TRUE,Weekly Summary
+SAMPLE-0015,Sample advisory 0015,2026-03-22,3,3,TRUE,Advisory
+SAMPLE-0016,Sample advisory 0016,2025-09-02,2,0,FALSE,Weekly Summary
+SAMPLE-0017,Sample advisory 0017,2025-08-24,2,0,FALSE,Weekly Summary
+SAMPLE-0018,Sample advisory 0018,2025-08-18,3,3,TRUE,Advisory
+SAMPLE-0019,Sample advisory 0019,2025-04-12,2,0,FALSE,Advisory
+SAMPLE-0020,Sample advisory 0020,2026-01-12,1,0,FALSE,Technical Report
+SAMPLE-0021,Sample advisory 0021,2026-02-15,3,0,FALSE,Advisory
+SAMPLE-0022,Sample advisory 0022,2025-06-09,2,0,FALSE,Technical Report
+SAMPLE-0023,Sample advisory 0023,2025-11-25,2,10,TRUE,Technical Report
+SAMPLE-0024,Sample advisory 0024,2025-10-03,1,0,FALSE,Technical Report
+SAMPLE-0025,Sample advisory 0025,2025-08-23,1,37,TRUE,Weekly Summary
+SAMPLE-0026,Sample advisory 0026,2025-04-08,2,3,TRUE,Technical Report
+SAMPLE-0027,Sample advisory 0027,2026-02-25,4,35,TRUE,Advisory
+SAMPLE-0028,Sample advisory 0028,2025-10-16,2,0,FALSE,Advisory
+SAMPLE-0029,Sample advisory 0029,2025-06-30,2,0,FALSE,Technical Report
+SAMPLE-0030,Sample advisory 0030,2025-06-14,2,10,TRUE,Advisory
+SAMPLE-0031,Sample advisory 0031,2026-02-18,3,19,TRUE,Advisory
+SAMPLE-0032,Sample advisory 0032,2025-06-02,1,21,TRUE,Weekly Summary
+SAMPLE-0033,Sample advisory 0033,2026-01-24,2,11,TRUE,Weekly Summary
+SAMPLE-0034,Sample advisory 0034,2025-11-27,1,28,TRUE,Weekly Summary
+SAMPLE-0035,Sample advisory 0035,2025-09-30,2,16,TRUE,Weekly Summary
+SAMPLE-0036,Sample advisory 0036,2025-07-25,2,0,FALSE,Advisory
+SAMPLE-0037,Sample advisory 0037,2025-05-14,2,0,FALSE,Technical Report
+SAMPLE-0038,Sample advisory 0038,2025-05-26,1,6,TRUE,Weekly Summary
+SAMPLE-0039,Sample advisory 0039,2026-03-28,1,0,FALSE,Advisory
+SAMPLE-0040,Sample advisory 0040,2025-09-04,2,0,FALSE,Technical Report
+SAMPLE-0041,Sample advisory 0041,2025-08-12,3,0,FALSE,Weekly Summary
+SAMPLE-0042,Sample advisory 0042,2026-01-04,2,11,TRUE,Technical Report
+SAMPLE-0043,Sample advisory 0043,2026-03-12,3,27,TRUE,Technical Report
+SAMPLE-0044,Sample advisory 0044,2025-09-24,4,0,FALSE,Advisory
+SAMPLE-0045,Sample advisory 0045,2025-04-29,2,0,FALSE,Weekly Summary
+SAMPLE-0046,Sample advisory 0046,2025-07-15,3,28,TRUE,Advisory
+SAMPLE-0047,Sample advisory 0047,2025-04-23,2,33,TRUE,Advisory
+SAMPLE-0048,Sample advisory 0048,2025-04-22,2,19,TRUE,Technical Report
+SAMPLE-0049,Sample advisory 0049,2025-08-24,1,6,TRUE,Advisory
+SAMPLE-0050,Sample advisory 0050,2026-03-04,2,7,TRUE,Technical Report
+SAMPLE-0051,Sample advisory 0051,2025-11-27,1,0,FALSE,Technical Report
+SAMPLE-0052,Sample advisory 0052,2025-09-07,3,0,FALSE,Weekly Summary
+SAMPLE-0053,Sample advisory 0053,2025-11-21,2,1,TRUE,Weekly Summary
+SAMPLE-0054,Sample advisory 0054,2025-04-17,1,0,FALSE,Weekly Summary
+SAMPLE-0055,Sample advisory 0055,2025-11-20,2,0,FALSE,Advisory
+SAMPLE-0056,Sample advisory 0056,2026-02-17,3,3,TRUE,Weekly Summary
+SAMPLE-0057,Sample advisory 0057,2025-04-02,1,0,FALSE,Weekly Summary
+SAMPLE-0058,Sample advisory 0058,2025-12-25,4,14,TRUE,Technical Report
+SAMPLE-0059,Sample advisory 0059,2026-03-28,3,0,FALSE,Technical Report
+SAMPLE-0060,Sample advisory 0060,2026-01-31,2,36,TRUE,Technical Report
+SAMPLE-0061,Sample advisory 0061,2025-10-06,3,14,TRUE,Weekly Summary
+SAMPLE-0062,Sample advisory 0062,2025-06-23,1,12,TRUE,Technical Report
+SAMPLE-0063,Sample advisory 0063,2026-02-05,2,26,TRUE,Technical Report
+SAMPLE-0064,Sample advisory 0064,2025-07-19,3,0,FALSE,Technical Report
+SAMPLE-0065,Sample advisory 0065,2025-05-18,2,0,FALSE,Weekly Summary
+SAMPLE-0066,Sample advisory 0066,2026-03-19,4,29,TRUE,Weekly Summary
+SAMPLE-0067,Sample advisory 0067,2025-08-25,2,0,FALSE,Technical Report
+SAMPLE-0068,Sample advisory 0068,2026-02-17,3,0,FALSE,Advisory
+SAMPLE-0069,Sample advisory 0069,2025-10-27,1,29,TRUE,Technical Report
+SAMPLE-0070,Sample advisory 0070,2026-03-10,3,0,FALSE,Weekly Summary
+SAMPLE-0071,Sample advisory 0071,2025-04-02,2,0,FALSE,Advisory
+SAMPLE-0072,Sample advisory 0072,2026-02-28,1,0,FALSE,Advisory
+SAMPLE-0073,Sample advisory 0073,2025-12-30,2,0,FALSE,Weekly Summary
+SAMPLE-0074,Sample advisory 0074,2025-04-24,2,0,FALSE,Technical Report
+SAMPLE-0075,Sample advisory 0075,2026-04-01,1,33,TRUE,Technical Report
+SAMPLE-0076,Sample advisory 0076,2025-06-29,1,10,TRUE,Technical Report
+SAMPLE-0077,Sample advisory 0077,2026-03-18,2,0,FALSE,Technical Report
+SAMPLE-0078,Sample advisory 0078,2025-12-05,3,23,TRUE,Technical Report
+SAMPLE-0079,Sample advisory 0079,2026-03-28,4,40,TRUE,Technical Report
+SAMPLE-0080,Sample advisory 0080,2025-10-04,3,11,TRUE,Advisory
+SAMPLE-0081,Sample advisory 0081,2025-08-18,2,0,FALSE,Technical Report
+SAMPLE-0082,Sample advisory 0082,2025-12-15,2,0,FALSE,Advisory
+SAMPLE-0083,Sample advisory 0083,2026-02-16,2,0,FALSE,Weekly Summary
+SAMPLE-0084,Sample advisory 0084,2025-11-14,3,0,FALSE,Weekly Summary
+SAMPLE-0085,Sample advisory 0085,2025-05-26,1,0,FALSE,Technical Report
+SAMPLE-0086,Sample advisory 0086,2025-10-06,1,0,FALSE,Advisory
+SAMPLE-0087,Sample advisory 0087,2025-05-18,2,0,FALSE,Advisory
+SAMPLE-0088,Sample advisory 0088,2025-11-26,2,0,FALSE,Technical Report
+SAMPLE-0089,Sample advisory 0089,2025-05-25,3,0,FALSE,Advisory
+SAMPLE-0090,Sample advisory 0090,2025-09-26,3,25,TRUE,Weekly Summary
+SAMPLE-0091,Sample advisory 0091,2025-10-23,3,0,FALSE,Technical Report
+SAMPLE-0092,Sample advisory 0092,2025-09-18,1,3,TRUE,Technical Report
+SAMPLE-0093,Sample advisory 0093,2025-09-30,1,35,TRUE,Weekly Summary
+SAMPLE-0094,Sample advisory 0094,2025-06-24,2,0,FALSE,Technical Report
+SAMPLE-0095,Sample advisory 0095,2025-08-06,3,13,TRUE,Advisory
+SAMPLE-0096,Sample advisory 0096,2025-10-18,1,0,FALSE,Advisory
+SAMPLE-0097,Sample advisory 0097,2025-12-30,3,0,FALSE,Advisory
+SAMPLE-0098,Sample advisory 0098,2025-08-03,3,22,TRUE,Advisory
+SAMPLE-0099,Sample advisory 0099,2025-09-06,3,39,TRUE,Technical Report
+SAMPLE-0100,Sample advisory 0100,2026-02-13,3,28,TRUE,Technical Report
+SAMPLE-0101,Sample advisory 0101,2025-05-28,1,22,TRUE,Technical Report
+SAMPLE-0102,Sample advisory 0102,2025-08-30,2,0,FALSE,Advisory
+SAMPLE-0103,Sample advisory 0103,2025-11-03,3,0,FALSE,Technical Report
+SAMPLE-0104,Sample advisory 0104,2025-06-30,4,0,FALSE,Weekly Summary
+SAMPLE-0105,Sample advisory 0105,2025-12-31,2,25,TRUE,Technical Report
+SAMPLE-0106,Sample advisory 0106,2026-02-07,2,24,TRUE,Advisory
+SAMPLE-0107,Sample advisory 0107,2025-11-23,2,10,TRUE,Weekly Summary
+SAMPLE-0108,Sample advisory 0108,2025-07-12,3,0,FALSE,Advisory
+SAMPLE-0109,Sample advisory 0109,2025-06-15,3,34,TRUE,Advisory
+SAMPLE-0110,Sample advisory 0110,2026-03-19,3,0,FALSE,Technical Report
+SAMPLE-0111,Sample advisory 0111,2025-04-10,3,19,TRUE,Technical Report
+SAMPLE-0112,Sample advisory 0112,2025-08-19,2,0,FALSE,Advisory
+SAMPLE-0113,Sample advisory 0113,2025-04-11,3,0,FALSE,Weekly Summary
+SAMPLE-0114,Sample advisory 0114,2025-09-07,3,0,FALSE,Advisory
+SAMPLE-0115,Sample advisory 0115,2025-06-16,3,0,FALSE,Advisory
+SAMPLE-0116,Sample advisory 0116,2025-12-02,2,0,FALSE,Advisory
+SAMPLE-0117,Sample advisory 0117,2025-06-21,1,0,FALSE,Advisory
+SAMPLE-0118,Sample advisory 0118,2026-03-13,4,22,TRUE,Advisory
+SAMPLE-0119,Sample advisory 0119,2025-12-09,1,22,TRUE,Weekly Summary
+SAMPLE-0120,Sample advisory 0120,2025-07-17,3,23,TRUE,Advisory
+SAMPLE-0121,Sample advisory 0121,2025-07-22,1,0,FALSE,Technical Report
+SAMPLE-0122,Sample advisory 0122,2025-06-14,2,0,FALSE,Advisory
+SAMPLE-0123,Sample advisory 0123,2025-06-12,3,5,TRUE,Weekly Summary

@@ -1,0 +1,17 @@
+# Local configuration - may contain internal endpoints or credentials
+config.json
+
+# Generated output
+build/
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store

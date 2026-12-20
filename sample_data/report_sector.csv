@@ -1,0 +1,190 @@
+ReportId,Sector
+SAMPLE-0001,Sub-sector A
+SAMPLE-0002,Sub-sector D
+SAMPLE-0002,Sub-sector B
+SAMPLE-0003,Out-of-scope sector E
+SAMPLE-0003,Out-of-scope sector F
+SAMPLE-0004,Out-of-scope sector E
+SAMPLE-0004,Sub-sector B
+SAMPLE-0005,Sub-sector B
+SAMPLE-0006,Sub-sector C
+SAMPLE-0007,Out-of-scope sector E
+SAMPLE-0008,Sub-sector C
+SAMPLE-0008,Sub-sector A
+SAMPLE-0009,Sub-sector C
+SAMPLE-0009,Sub-sector B
+SAMPLE-0010,Out-of-scope sector F
+SAMPLE-0011,Sub-sector D
+SAMPLE-0012,Sub-sector D
+SAMPLE-0012,Out-of-scope sector F
+SAMPLE-0013,Sub-sector C
+SAMPLE-0014,Out-of-scope sector F
+SAMPLE-0014,Sub-sector C
+SAMPLE-0015,Sub-sector C
+SAMPLE-0016,Sub-sector D
+SAMPLE-0016,Sub-sector A
+SAMPLE-0017,Sub-sector C
+SAMPLE-0018,Out-of-scope sector F
+SAMPLE-0019,Sub-sector D
+SAMPLE-0020,Sub-sector D
+SAMPLE-0020,Sub-sector B
+SAMPLE-0021,Sub-sector A
+SAMPLE-0021,Sub-sector B
+SAMPLE-0022,Sub-sector A
+SAMPLE-0022,Sub-sector C
+SAMPLE-0023,Out-of-scope sector E
+SAMPLE-0023,Sub-sector D
+SAMPLE-0024,Sub-sector C
+SAMPLE-0024,Out-of-scope sector E
+SAMPLE-0025,Sub-sector A
+SAMPLE-0025,Out-of-scope sector F
+SAMPLE-0026,Out-of-scope sector E
+SAMPLE-0027,Sub-sector A
+SAMPLE-0028,Out-of-scope sector E
+SAMPLE-0028,Sub-sector C
+SAMPLE-0029,Out-of-scope sector E
+SAMPLE-0029,Sub-sector B
+SAMPLE-0030,Out-of-scope sector F
+SAMPLE-0031,Sub-sector C
+SAMPLE-0032,Sub-sector B
+SAMPLE-0032,Sub-sector D
+SAMPLE-0033,Sub-sector D
+SAMPLE-0033,Out-of-scope sector E
+SAMPLE-0034,Sub-sector D
+SAMPLE-0034,Sub-sector B
+SAMPLE-0035,Sub-sector B
+SAMPLE-0035,Sub-sector A
+SAMPLE-0036,Sub-sector C
+SAMPLE-0036,Out-of-scope sector F
+SAMPLE-0037,Sub-sector C
+SAMPLE-0037,Out-of-scope sector F
+SAMPLE-0038,Out-of-scope sector E
+SAMPLE-0038,Sub-sector C
+SAMPLE-0039,Out-of-scope sector F
+SAMPLE-0040,Sub-sector A
+SAMPLE-0041,Out-of-scope sector E
+SAMPLE-0041,Sub-sector C
+SAMPLE-0042,Sub-sector D
+SAMPLE-0043,Sub-sector C
+SAMPLE-0044,Sub-sector D
+SAMPLE-0044,Sub-sector A
+SAMPLE-0045,Sub-sector A
+SAMPLE-0045,Sub-sector D
+SAMPLE-0046,Sub-sector D
+SAMPLE-0047,Sub-sector D
+SAMPLE-0048,Out-of-scope sector E
+SAMPLE-0049,Sub-sector B
+SAMPLE-0050,Sub-sector A
+SAMPLE-0051,Sub-sector C
+SAMPLE-0052,Sub-sector C
+SAMPLE-0052,Sub-sector A
+SAMPLE-0053,Sub-sector A
+SAMPLE-0053,Out-of-scope sector E
+SAMPLE-0054,Out-of-scope sector F
+SAMPLE-0055,Sub-sector A
+SAMPLE-0056,Sub-sector D
+SAMPLE-0057,Out-of-scope sector E
+SAMPLE-0057,Sub-sector C
+SAMPLE-0058,Sub-sector B
+SAMPLE-0058,Sub-sector D
+SAMPLE-0059,Sub-sector B
+SAMPLE-0059,Out-of-scope sector F
+SAMPLE-0060,Sub-sector B
+SAMPLE-0060,Sub-sector A
+SAMPLE-0061,Sub-sector C
+SAMPLE-0062,Out-of-scope sector E
+SAMPLE-0062,Sub-sector B
+SAMPLE-0063,Out-of-scope sector E
+SAMPLE-0064,Sub-sector B
+SAMPLE-0065,Sub-sector B
+SAMPLE-0065,Sub-sector C
+SAMPLE-0066,Sub-sector C
+SAMPLE-0067,Sub-sector D
+SAMPLE-0067,Out-of-scope sector E
+SAMPLE-0068,Sub-sector A
+SAMPLE-0069,Sub-sector A
+SAMPLE-0069,Out-of-scope sector F
+SAMPLE-0070,Out-of-scope sector F
+SAMPLE-0070,Sub-sector B
+SAMPLE-0071,Sub-sector B
+SAMPLE-0071,Sub-sector C
+SAMPLE-0072,Out-of-scope sector E
+SAMPLE-0072,Sub-sector D
+SAMPLE-0073,Sub-sector C
+SAMPLE-0074,Sub-sector A
+SAMPLE-0075,Sub-sector D
+SAMPLE-0075,Out-of-scope sector F
+SAMPLE-0076,Out-of-scope sector E
+SAMPLE-0077,Sub-sector C
+SAMPLE-0077,Sub-sector A
+SAMPLE-0078,Out-of-scope sector E
+SAMPLE-0078,Out-of-scope sector F
+SAMPLE-0079,Out-of-scope sector E
+SAMPLE-0079,Sub-sector A
+SAMPLE-0080,Sub-sector B
+SAMPLE-0080,Out-of-scope sector E
+SAMPLE-0081,Sub-sector B
+SAMPLE-0081,Sub-sector A
+SAMPLE-0082,Out-of-scope sector F
+SAMPLE-0083,Sub-sector A
+SAMPLE-0084,Sub-sector B
+SAMPLE-0084,Sub-sector C
+SAMPLE-0085,Sub-sector D
+SAMPLE-0086,Sub-sector C
+SAMPLE-0087,Sub-sector A
+SAMPLE-0088,Out-of-scope sector F
+SAMPLE-0088,Sub-sector A
+SAMPLE-0089,Sub-sector C
+SAMPLE-0089,Sub-sector D
+SAMPLE-0090,Sub-sector B
+SAMPLE-0091,Sub-sector B
+SAMPLE-0091,Out-of-scope sector E
+SAMPLE-0092,Out-of-scope sector F
+SAMPLE-0092,Out-of-scope sector E
+SAMPLE-0093,Sub-sector C
+SAMPLE-0093,Out-of-scope sector E
+SAMPLE-0094,Sub-sector B
+SAMPLE-0095,Out-of-scope sector F
+SAMPLE-0095,Sub-sector C
+SAMPLE-0096,Sub-sector C
+SAMPLE-0097,Sub-sector A
+SAMPLE-0097,Out-of-scope sector E
+SAMPLE-0098,Out-of-scope sector E
+SAMPLE-0098,Sub-sector A
+SAMPLE-0099,Sub-sector A
+SAMPLE-0100,Sub-sector B
+SAMPLE-0100,Sub-sector A
+SAMPLE-0101,Sub-sector C
+SAMPLE-0102,Sub-sector B
+SAMPLE-0103,Out-of-scope sector F
+SAMPLE-0103,Out-of-scope sector E
+SAMPLE-0104,Sub-sector B
+SAMPLE-0104,Sub-sector A
+SAMPLE-0105,Sub-sector D
+SAMPLE-0106,Sub-sector C
+SAMPLE-0107,Sub-sector C
+SAMPLE-0108,Sub-sector A
+SAMPLE-0108,Out-of-scope sector E
+SAMPLE-0109,Sub-sector B
+SAMPLE-0109,Sub-sector D
+SAMPLE-0110,Sub-sector D
+SAMPLE-0111,Out-of-scope sector F
+SAMPLE-0111,Sub-sector C
+SAMPLE-0112,Out-of-scope sector F
+SAMPLE-0113,Out-of-scope sector E
+SAMPLE-0114,Out-of-scope sector F
+SAMPLE-0115,Sub-sector A
+SAMPLE-0115,Sub-sector D
+SAMPLE-0116,Sub-sector D
+SAMPLE-0116,Sub-sector C
+SAMPLE-0117,Sub-sector B
+SAMPLE-0117,Out-of-scope sector E
+SAMPLE-0118,Sub-sector D
+SAMPLE-0119,Sub-sector A
+SAMPLE-0119,Out-of-scope sector F
+SAMPLE-0120,Out-of-scope sector F
+SAMPLE-0120,Sub-sector D
+SAMPLE-0121,Sub-sector D
+SAMPLE-0122,Sub-sector C
+SAMPLE-0122,Out-of-scope sector F
+SAMPLE-0123,Sub-sector B

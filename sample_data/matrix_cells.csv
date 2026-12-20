@@ -1,0 +1,72 @@
+CellKey,Tactic,TechniqueName,SlotIndex
+Initial Access|Technique A1,Initial Access,Technique A1,0
+Initial Access|Technique A2,Initial Access,Technique A2,1
+Initial Access|Technique A3,Initial Access,Technique A3,2
+Initial Access|Technique A4,Initial Access,Technique A4,3
+Initial Access|Technique A5,Initial Access,Technique A5,4
+Execution|Technique B1,Execution,Technique B1,0
+Execution|Technique B2,Execution,Technique B2,1
+Execution|Technique B3,Execution,Technique B3,2
+Execution|Technique B4,Execution,Technique B4,3
+Execution|Technique B5,Execution,Technique B5,4
+Execution|Technique B6,Execution,Technique B6,5
+Execution|Technique B7,Execution,Technique B7,6
+Execution|Technique B8,Execution,Technique B8,7
+Persistence|Technique C1,Persistence,Technique C1,0
+Persistence|Technique C2,Persistence,Technique C2,1
+Persistence|Technique C3,Persistence,Technique C3,2
+Persistence|Technique C4,Persistence,Technique C4,3
+Persistence|Technique C5,Persistence,Technique C5,4
+Privilege Escalation|Technique D1,Privilege Escalation,Technique D1,0
+Privilege Escalation|Technique D2,Privilege Escalation,Technique D2,1
+Privilege Escalation|Technique D3,Privilege Escalation,Technique D3,2
+Privilege Escalation|Technique D4,Privilege Escalation,Technique D4,3
+Privilege Escalation|Technique D5,Privilege Escalation,Technique D5,4
+Privilege Escalation|Technique D6,Privilege Escalation,Technique D6,5
+Evasion|Technique E1,Evasion,Technique E1,0
+Evasion|Technique E2,Evasion,Technique E2,1
+Evasion|Technique E3,Evasion,Technique E3,2
+Evasion|Technique E4,Evasion,Technique E4,3
+Evasion|Technique E5,Evasion,Technique E5,4
+Discovery|Technique F1,Discovery,Technique F1,0
+Discovery|Technique F2,Discovery,Technique F2,1
+Discovery|Technique F3,Discovery,Technique F3,2
+Discovery|Technique F4,Discovery,Technique F4,3
+Discovery|Technique F5,Discovery,Technique F5,4
+Lateral Movement|Technique G1,Lateral Movement,Technique G1,0
+Lateral Movement|Technique G2,Lateral Movement,Technique G2,1
+Lateral Movement|Technique G3,Lateral Movement,Technique G3,2
+Lateral Movement|Technique G4,Lateral Movement,Technique G4,3
+Lateral Movement|Technique G5,Lateral Movement,Technique G5,4
+Lateral Movement|Technique G6,Lateral Movement,Technique G6,5
+Collection|Technique H1,Collection,Technique H1,0
+Collection|Technique H2,Collection,Technique H2,1
+Collection|Technique H3,Collection,Technique H3,2
+Collection|Technique H4,Collection,Technique H4,3
+Collection|Technique H5,Collection,Technique H5,4
+Command and Control|Technique I1,Command and Control,Technique I1,0
+Command and Control|Technique I2,Command and Control,Technique I2,1
+Command and Control|Technique I3,Command and Control,Technique I3,2
+Command and Control|Technique I4,Command and Control,Technique I4,3
+Command and Control|Technique I5,Command and Control,Technique I5,4
+Command and Control|Technique I6,Command and Control,Technique I6,5
+Inhibit Response|Technique J1,Inhibit Response,Technique J1,0
+Inhibit Response|Technique J2,Inhibit Response,Technique J2,1
+Inhibit Response|Technique J3,Inhibit Response,Technique J3,2
+Inhibit Response|Technique J4,Inhibit Response,Technique J4,3
+Inhibit Response|Technique J5,Inhibit Response,Technique J5,4
+Inhibit Response|Technique J6,Inhibit Response,Technique J6,5
+Impair Process Control|Technique K1,Impair Process Control,Technique K1,0
+Impair Process Control|Technique K2,Impair Process Control,Technique K2,1
+Impair Process Control|Technique K3,Impair Process Control,Technique K3,2
+Impair Process Control|Technique K4,Impair Process Control,Technique K4,3
+Impair Process Control|Technique K5,Impair Process Control,Technique K5,4
+Impair Process Control|Technique K6,Impair Process Control,Technique K6,5
+Impair Process Control|Technique K7,Impair Process Control,Technique K7,6
+Impair Process Control|Technique K8,Impair Process Control,Technique K8,7
+Impact|Technique L1,Impact,Technique L1,0
+Impact|Technique L2,Impact,Technique L2,1
+Impact|Technique L3,Impact,Technique L3,2
+Impact|Technique L4,Impact,Technique L4,3
+Impact|Technique L5,Impact,Technique L5,4
+Impact|Technique L6,Impact,Technique L6,5

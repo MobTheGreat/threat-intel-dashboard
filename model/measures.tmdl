@@ -1,0 +1,250 @@
+table _Measures
+
+	/// Count of intelligence reports in the current filter context. The base volume measure every card and chart builds on.
+	measure 'Total Reports' = COUNTROWS(Reports)
+		formatString: #,0
+		displayFolder: 1 Volume
+
+	/// Sum of indicator counts across reports in context (indicators ship with the report's IOC feed).
+	measure 'Total IOCs' = SUM(Reports[IOCCount])
+		formatString: #,0
+		displayFolder: 4 IOC
+
+	/// Reports that ship a downloadable IOC feed (CSV/STIX).
+	measure 'Reports with IOC Feed' = CALCULATE([Total Reports], Reports[HasIOCFeed]=TRUE())
+		formatString: #,0
+		displayFolder: 4 IOC
+
+	/// Reports at source threat level 4 ("Severe") - the feed's scale runs 0-4, so >=4 means exactly the top level; level-3 "Elevated" is deliberately excluded. Displayed as "SEVERE (TL-4)".
+	measure 'High Severity Reports' = CALCULATE([Total Reports], Reports[ThreatLevel]>=4)
+		formatString: #,0
+		displayFolder: 2 Severity
+
+	measure '% High Severity' = DIVIDE([High Severity Reports],[Total Reports])
+		formatString: 0.0%
+		displayFolder: 2 Severity
+
+	/// Distinct named adversary groups appearing on reports in context.
+	measure 'Threat Groups Tracked' = DISTINCTCOUNT(Bridge_ThreatGroup[Threat Group])
+		formatString: #,0
+		displayFolder: 3 Coverage
+
+	measure 'Latest Release Date' = MAX(Reports[ReleaseDate])
+		formatString: yyyy-mm-dd
+		displayFolder: 5 Freshness
+
+	/// Shown on the DATA AS OF card, in the display's local time zone (the display board's audience clock).
+	measure 'Data Last Refreshed' = MAX(LastRefresh[Refreshed On Central])
+		formatString: yyyy-mm-dd hh:nn
+		displayFolder: 5 Freshness
+
+	/// One row per CVE cited by a intelligence report in the window - CVE_Detail is keyed on source tags; NVD only enriches. The gap between this and [CVEs Scored] shows how many cited CVEs NVD could not score (including degraded batches after an NVD outage).
+	measure 'Cited CVEs (Source)' = COUNTROWS(CVE_Detail)
+		formatString: #,0
+		displayFolder: 6 CVE Risk
+
+	/// Cited CVEs that NVD returned a CVSS score for.
+	measure 'CVEs Scored' = CALCULATE(COUNTROWS(CVE_Detail), NOT(ISBLANK(CVE_Detail[CvssScore])))
+		formatString: #,0
+		displayFolder: 6 CVE Risk
+
+	/// Cited CVEs on the CISA Known Exploited Vulnerabilities list.
+	measure 'KEV CVEs' = CALCULATE(COUNTROWS(CVE_Detail), CVE_Detail[IsKev] = TRUE())
+		formatString: #,0
+		displayFolder: 6 CVE Risk
+
+	/// Cited CVEs with a CVSS base severity of Critical.
+	measure 'Critical CVEs' = CALCULATE(COUNTROWS(CVE_Detail), CVE_Detail[CvssSeverity] = "CRITICAL")
+		formatString: #,0
+		displayFolder: 6 CVE Risk
+
+	measure 'High CVEs' = CALCULATE(COUNTROWS(CVE_Detail), CVE_Detail[CvssSeverity] = "HIGH")
+		formatString: #,0
+		displayFolder: 6 CVE Risk
+
+	measure 'Critical or High CVEs' = CALCULATE(COUNTROWS(CVE_Detail), CVE_Detail[SeverityRank] >= 4)
+		formatString: #,0
+		displayFolder: 6 CVE Risk
+
+	measure 'Avg CVSS' = AVERAGE(CVE_Detail[CvssScore])
+		formatString: 0.0
+		displayFolder: 6 CVE Risk
+
+	measure 'Max CVSS' = MAX(CVE_Detail[CvssScore])
+		formatString: 0.0
+		displayFolder: 6 CVE Risk
+
+	measure '% Critical or High' = DIVIDE([Critical or High CVEs], [CVEs Scored])
+		formatString: 0.0%
+		displayFolder: 6 CVE Risk
+
+	measure '% KEV of CVEs' = DIVIDE([KEV CVEs], [Cited CVEs (Source)])
+		formatString: 0.0%
+		displayFolder: 6 CVE Risk
+
+	measure 'Reports with KEV' = CALCULATE([Total Reports], CVE_Detail[IsKev] = TRUE())
+		formatString: #,0
+		displayFolder: 6 CVE Risk
+
+	measure 'Reports with Critical CVE' = CALCULATE([Total Reports], CVE_Detail[SeverityRank] = 5)
+		formatString: #,0
+		displayFolder: 6 CVE Risk
+
+	measure 'CVSS Scale Max' = 10
+		formatString: 0
+		displayFolder: 6 CVE Risk
+		isHidden
+
+	/// NVD publish date of the newest CVE cited by the source feed (an NVD field, despite living on the source-feed-keyed CVE_Detail table).
+	measure 'Newest Cited CVE Published' = MAX(CVE_Detail[PublishedDate])
+		formatString: mmm dd, yyyy
+		displayFolder: 6 CVE Risk
+
+	/// Anchor for the timeframe window = the date of the last data refresh (Central), so the reporting window always ends "today" instead of trailing at the newest report's release date.
+	measure 'TF End Date' = VAR t = CALCULATE ( MAX ( LastRefresh[Refreshed On Central] ), REMOVEFILTERS () ) RETURN DATE ( YEAR ( t ), MONTH ( t ), DAY ( t ) )
+		formatString: yyyy-mm-dd
+		displayFolder: 7 Timeframe
+
+	/// Start of the selected timeframe window, counted back from [TF End Date] (the refresh day). No selection shows all dates.
+	measure 'TF Start Date' = VAR e = [TF End Date] VAR sel = SELECTEDVALUE ( Timeframe[Timeframe] ) RETURN SWITCH ( sel, "7D", e - 7, "30D", e - 30, "6M", EDATE ( e, -6 ), "12M", EDATE ( e, -12 ), DATE ( 1900, 1, 1 ) )
+		formatString: yyyy-mm-dd
+		displayFolder: 7 Timeframe
+
+	/// Dynamic text for a card showing the active timeframe and its date range.
+	measure 'Timeframe Label' = VAR sel = SELECTEDVALUE ( Timeframe[Timeframe] ) VAR e = [TF End Date] VAR s = [TF Start Date] VAR w = SWITCH ( sel, "7D", "LAST 7 DAYS", "30D", "LAST 30 DAYS", "6M", "LAST 6 MONTHS", "12M", "LAST 12 MONTHS", "ALL DATES" ) RETURN IF ( ISBLANK ( sel ), "Showing: all dates (through " & FORMAT ( e, "MMM d, yyyy" ) & ")", "Showing: " & w & " (" & FORMAT ( s, "MMM d, yyyy" ) & " – " & FORMAT ( e, "MMM d, yyyy" ) & ")" )
+		displayFolder: 7 Timeframe
+
+	/// Distinct matrix cells (ICS techniques) an adversary group has been observed using, in the current scope/window. Framework-gated; tags are normalized to cells via TechMap so spelling variants count once. Written with CONTAINS over TechMap (the [ATT Unmapped Tags] idiom) - an earlier version using a SELECTCOLUMNS extension-column reference deployed but broke the whole model script at query time ("Failed to resolve name 'SYNTAXERROR'").
+	measure 'ATT Group Breadth Base' = VAR techs = CALCULATETABLE ( VALUES ( Bridge_Technique[Technique] ), Bridge_Technique[Framework] = "ICS ATT&CK Technique" ) RETURN COUNTROWS ( DISTINCT ( SELECTCOLUMNS ( FILTER ( TechMap, CONTAINS ( techs, Bridge_Technique[Technique], TechMap[SourceTag] ) ), "CellK", TechMap[CellKey] ) ) )
+		formatString: #,0
+		displayFolder: 8 ATT&CK ICS
+		isHidden
+
+	/// Bar length for the top-adversaries-by-breadth chart: distinct ICS techniques per group, top 6 only - blank outside the top 6 so exactly 6 bars fit the 190px panel without scrolling. Ties break on group name.
+	measure 'ATT Group Breadth' = VAR g = SELECTEDVALUE ( Dim_ThreatGroup[Threat Group] ) VAR n = [ATT Group Breadth Base] VAR pool = FILTER ( ADDCOLUMNS ( ALLSELECTED ( Dim_ThreatGroup ), "@n", [ATT Group Breadth Base] ), [@n] > 0 ) VAR ahead = COUNTROWS ( FILTER ( pool, [@n] > n || ( [@n] = n && Dim_ThreatGroup[Threat Group] < g ) ) ) RETURN IF ( n > 0 && COALESCE ( ahead, 0 ) < 6, n )
+		formatString: #,0
+		displayFolder: 8 ATT&CK ICS
+
+	/// Title for the breadth chart; carries the unmapped-tag canary (all-time tag spellings) when nonzero, since the report list that used to surface it was removed.
+	measure 'ATT Breadth Title' = VAR u = [ATT Unmapped Tags] VAR warn = IF ( u > 0, "   ·   " & UNICHAR ( 9888 ) & " " & FORMAT ( u, "0" ) & " UNMAPPED TAGS", "" ) RETURN "TOP ADVERSARIES — DISTINCT ICS TECHNIQUES USED" & warn
+		displayFolder: 8 ATT&CK ICS
+
+	/// Distinct adversary groups per matrix cell. Framework-gated so Enterprise-framework taggings of dual-framework techniques cannot inflate ICS cells - keeps this consistent with the exec page's [Exec Tech Bar] report counts.
+	measure 'Groups in Cell' = IF ( HASONEVALUE ( ATTACK_ICS[CellKey] ), CALCULATE ( DISTINCTCOUNT ( Bridge_ThreatGroup[Threat Group] ), Bridge_Technique[Framework] = "ICS ATT&CK Technique" ) )
+		formatString: #,0
+		displayFolder: 8 ATT&CK ICS
+
+	measure 'Cell Label' = VAR t = SELECTEDVALUE ( ATTACK_ICS[TechniqueName] ) VAR g = [Groups in Cell] RETURN IF ( ISBLANK ( t ), BLANK (), t & IF ( ISBLANK ( g ) || g = 0, "", " (" & FORMAT ( g, "0" ) & ")" ) )
+		displayFolder: 8 ATT&CK ICS
+
+	/// Heat ramp for the matrix, by adversary groups per technique. Buckets and colors MUST match the legend textbox on the ATT&CK page - change them together.
+	measure 'Cell Color' = VAR t = SELECTEDVALUE ( ATTACK_ICS[TechniqueName] ) VAR g = [Groups in Cell] RETURN SWITCH ( TRUE (), ISBLANK ( t ), "#00000000", ISBLANK ( g ) || g = 0, "#14161B4D", g <= 2, "#2C4A75", g <= 5, "#6E5D14", g <= 8, "#8A3A12", "#B32430" )
+		displayFolder: 8 ATT&CK ICS
+
+	measure 'Cell Font Color' = VAR t = SELECTEDVALUE ( ATTACK_ICS[TechniqueName] ) VAR g = [Groups in Cell] RETURN SWITCH ( TRUE (), ISBLANK ( t ), "#00000000", ISBLANK ( g ) || g = 0, "#626C7B", g <= 2, "#B7D4F5", g <= 5, "#F2D45A", g <= 8, "#FFC08A", "#FFE3E0" )
+		displayFolder: 8 ATT&CK ICS
+
+	/// Report count, forced to 0 instead of blank so the executive wall-board cards never render empty.
+	measure 'Exec Sector Reports' = [Total Reports] + 0
+		formatString: #,0
+		displayFolder: 9 Executive
+
+	measure 'Exec High Severity' = [High Severity Reports] + 0
+		formatString: #,0
+		displayFolder: 9 Executive
+
+	measure 'Exec % High Severity' = DIVIDE([High Severity Reports], [Total Reports], 0)
+		formatString: 0.0%
+		displayFolder: 9 Executive
+
+	measure 'Exec Adversary Groups' = [Threat Groups Tracked] + 0
+		formatString: #,0
+		displayFolder: 9 Executive
+
+	measure 'Exec Critical CVEs' = [Critical CVEs] + 0
+		formatString: #,0
+		displayFolder: 9 Executive
+
+	measure 'Exec KEV CVEs' = [KEV CVEs] + 0
+		formatString: #,0
+		displayFolder: 9 Executive
+
+	/// Distinct CVEs cited by in-window reports, blank-safe for the KPI card. Pairs with EXPLOITED (KEV) as a cited-then-exploited funnel.
+	measure 'Exec Cited CVEs' = [Cited CVEs (Source)] + 0
+		formatString: #,0
+		displayFolder: 9 Executive
+
+	measure 'Exec IOCs' = [Total IOCs] + 0
+		formatString: #,0
+		displayFolder: 9 Executive
+
+	/// Reports in a fixed rolling 12-month window anchored on [TF End Date] (the refresh day). Blank outside the window so the trend axis self-trims to 12 months no matter what the timeframe slicer says.
+	measure 'Exec Reports 12M' = VAR e = [TF End Date] VAR s = EDATE ( e, -12 ) VAR mn = MIN ( 'Date'[Date] ) VAR mx = MAX ( 'Date'[Date] ) RETURN IF ( mx >= s && mn <= e, CALCULATE ( [Total Reports], KEEPFILTERS ( 'Date'[Date] >= s && 'Date'[Date] <= e ) ) + 0 )
+		formatString: #,0
+		displayFolder: 9 Executive
+
+	/// High-severity companion to [Exec Reports 12M]. Returns 0 (not blank) for months that had reports but no severe ones, so the paired columns stay aligned.
+	measure 'Exec High Sev 12M' = VAR e = [TF End Date] VAR s = EDATE ( e, -12 ) VAR mn = MIN ( 'Date'[Date] ) VAR mx = MAX ( 'Date'[Date] ) RETURN IF ( mx >= s && mn <= e, CALCULATE ( [High Severity Reports], KEEPFILTERS ( 'Date'[Date] >= s && 'Date'[Date] <= e ) ) + 0 )
+		formatString: #,0
+		displayFolder: 9 Executive
+
+	/// Header strip text: the active window's start and end. The end is the refresh day ([TF End Date]), not the newest report's date. Only the date-side filters are removed - the page's sector-scope filter is kept, so the "ALL DATES" start is the oldest IN-SCOPE report, matching the data below it.
+	measure 'Exec Window Label' = VAR e = [TF End Date] VAR s0 = [TF Start Date] VAR minRel = CALCULATE ( MIN ( Reports[ReleaseDate] ), REMOVEFILTERS ( 'Date' ), REMOVEFILTERS ( Timeframe ), KEEPFILTERS ( Reports[InInScope] = TRUE () ) ) VAR s = IF ( ISBLANK ( s0 ) || s0 < minRel, minRel, s0 ) RETURN UPPER ( FORMAT ( s, "MMM d, yyyy" ) ) & " " & UNICHAR ( 8594 ) & " " & UPPER ( FORMAT ( e, "MMM d, yyyy" ) )
+		displayFolder: 9 Executive
+
+	/// Value color for the two CVE KPI cards: amber when NVD enrichment is degraded (some cited CVEs unscored), so a failed NVD batch is visible exactly where CRITICAL/KEV silently shrink. Mirrors the DATA AS OF freshness-color pattern.
+	measure 'CVE Coverage Color' = IF ( [CVEs Scored] < [Cited CVEs (Source)], "#F2D45A", "#E6E8EC" )
+		displayFolder: 9 Executive
+
+	/// Cell background for the threat-level column in the intelligence feed table.
+	measure 'Threat Level Color' = SWITCH ( SELECTEDVALUE ( Reports[ThreatLevel] ), 4, "#3B1517", 3, "#3A2611", 2, "#2F2B13", 1, "#152634", "#1B1C20" )
+		displayFolder: 9 Executive
+
+	/// Cell font colour paired with [Threat Level Color].
+	measure 'Threat Level Font Color' = SWITCH ( SELECTEDVALUE ( Reports[ThreatLevel] ), 4, "#FF6F63", 3, "#FFAA5E", 2, "#E9C64B", 1, "#74ACE8", "#A8ADB8" )
+		displayFolder: 9 Executive
+
+	/// Bar colour for the sub-sector chart.
+	measure 'Sector Scope Color' = SWITCH ( SELECTEDVALUE ( Dim_Sector[Sector Group] ), "Electric Power", "#3987E5", "Oil & Gas", "#E8A317", "Renewables", "#2FBF71", "Nuclear", "#9085E9", "Hydropower", "#38B6C4", "#5A6070" )
+		displayFolder: 9 Executive
+
+	/// Blank rather than 0 when a category has no in-scope reports, so charts drop empty categories and can be ranked by value. Cards keep [Exec Sector Reports] (+0).
+	measure 'Exec Reports (chart)' = VAR r = [Total Reports] RETURN IF ( r > 0, r )
+		formatString: #,0
+		displayFolder: 9 Executive
+
+	/// IOC count for the intelligence feed. Blank when the row is not a real report, which collapses the Date x Title cross join the table would otherwise render.
+	measure 'Exec Feed IOCs' = IF ( NOT ISBLANK ( COUNTROWS ( Reports ) ), [Total IOCs] + 0 )
+		formatString: #,0
+		displayFolder: 9 Executive
+
+	/// Reports per ICS technique, top 6 only - blank outside the top 6 so the row drops (6 bars fit the 204px panel without scrolling; 8 forced a scrollbar). Ties break on technique name so exactly 6 bars render. Counts only reports whose tag row is ICS-framework: for techniques that exist in both Enterprise and ICS ATT&CK (Valid Accounts, Remote Services, ...) an unfiltered count would also pick up Enterprise-only taggings and inflate the bar.
+	measure 'Exec Tech Bar' = VAR cur = SELECTEDVALUE ( Dim_Technique[Technique] ) VAR ics = SELECTEDVALUE ( Dim_Technique[IsICS] ) VAR n = CALCULATE ( [Total Reports], Bridge_Technique[Framework] = "ICS ATT&CK Technique" ) VAR pool = FILTER ( ADDCOLUMNS ( FILTER ( ALLSELECTED ( Dim_Technique ), Dim_Technique[IsICS] ), "@n", CALCULATE ( [Total Reports], Bridge_Technique[Framework] = "ICS ATT&CK Technique" ) ), [@n] > 0 ) VAR ahead = COUNTROWS ( FILTER ( pool, [@n] > n || ( [@n] = n && Dim_Technique[Technique] < cur ) ) ) RETURN IF ( ics = TRUE () && n > 0 && COALESCE ( ahead, 0 ) < 6, n )
+		formatString: 0
+		displayFolder: 8 ATT&CK ICS
+
+	/// Bar fill for the most-observed techniques chart. Pool is ICS-framework-gated to match [Exec Tech Bar].
+	measure 'Exec Tech Color' = VAR n = [Exec Tech Bar] VAR pool = FILTER ( ADDCOLUMNS ( FILTER ( ALLSELECTED ( Dim_Technique ), Dim_Technique[IsICS] ), "@n", CALCULATE ( [Total Reports], Bridge_Technique[Framework] = "ICS ATT&CK Technique" ) ), [@n] > 0 ) VAR mx = MAXX ( pool, [@n] ) VAR r = DIVIDE ( n, mx ) RETURN IF ( ISBLANK ( n ), BLANK (), SWITCH ( TRUE (), r >= 0.8, "#F0483E", r >= 0.6, "#FF8A3D", r >= 0.4, "#E8A317", "#3987E5" ) )
+		displayFolder: 8 ATT&CK ICS
+
+	/// Distinct reports in an attribution slice. Slices overlap: a report naming several groups counts in each of them. Same body as [Exec Reports (chart)] - kept as a reference so the two can never drift.
+	measure 'Exec Slice Share' = [Exec Reports (chart)]
+		formatString: 0
+		displayFolder: 9 Executive
+
+	/// Colours the DATA AS OF card by age: white under 12h, amber to 26h, red beyond, red if LastRefresh did not load at all.
+	measure 'Data Freshness Color' = VAR t = MAX ( LastRefresh[Refreshed On] ) VAR h = IF ( ISBLANK ( t ), 9999, DATEDIFF ( t, NOW (), HOUR ) ) RETURN SWITCH ( TRUE (), h > 26, "#FF7A6E", h > 12, "#F2D45A", "#FFFFFF" )
+		displayFolder: 9 Executive
+
+	/// Header for the MITRE brief card: ATT&CK id + technique + tactic.
+	measure 'ATT MITRE Title' = IF ( HASONEVALUE ( ATTACK_ICS[CellKey] ), VAR n = SELECTEDVALUE ( ATTACK_ICS[TechniqueName] ) VAR mitreId = LOOKUPVALUE ( TechniqueInfo[MitreId], TechniqueInfo[TechniqueName], n ) RETURN COALESCE ( mitreId, UNICHAR ( 8212 ) ) & "   " & UNICHAR ( 9656 ) & "   " & UPPER ( n ) & "   ·   " & UPPER ( SELECTEDVALUE ( ATTACK_ICS[Tactic] ) ), "TECHNIQUE BRIEF — SELECT A CELL IN THE MATRIX" )
+		displayFolder: 8 ATT&CK ICS
+
+	/// Official MITRE ATT&CK for ICS description of the selected technique (from the static TechniqueInfo lookup, ATT&CK v18).
+	measure 'ATT Technique Brief' = IF ( HASONEVALUE ( ATTACK_ICS[CellKey] ), VAR b = LOOKUPVALUE ( TechniqueInfo[Brief], TechniqueInfo[TechniqueName], SELECTEDVALUE ( ATTACK_ICS[TechniqueName] ) ) RETURN COALESCE ( b, "No MITRE description is available for this technique." ), "Click any technique cell in the matrix above to see MITRE's official description of that technique, and to filter the adversary chart to the groups observed using it." )
+		displayFolder: 8 ATT&CK ICS
+
+	/// QA canary: ICS technique tags present in the current data that reach no matrix cell - no direct CellKey match and no TechMap override row. When nonzero, those tags are silently absent from the heat map; add override rows to TechMap. Surfaced in [ATT Breadth Title] so tag-vocabulary drift is caught from the display board.
+	measure 'ATT Unmapped Tags' = CALCULATE ( COUNTROWS ( FILTER ( CALCULATETABLE ( VALUES ( Bridge_Technique[Technique] ), Bridge_Technique[Framework] = "ICS ATT&CK Technique" ), NOT CONTAINS ( TechMap, TechMap[SourceTag], Bridge_Technique[Technique] ) ) ), REMOVEFILTERS () ) + 0
+		formatString: #,0
+		displayFolder: 8 ATT&CK ICS
