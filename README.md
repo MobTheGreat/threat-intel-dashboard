@@ -198,3 +198,7 @@ the pages.
   or per business unit restrictions.
 - **The technique matrix is point in time.** It shows current coverage, not
   how coverage has moved. Keeping a monthly snapshot would let it show drift.
+
+## License
+
+Released under the MIT License. See `LICENSE`.
